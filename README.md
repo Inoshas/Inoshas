@@ -42,7 +42,7 @@ More projects: [**github.com/Inoshas**](https://github.com/Inoshas)
 ### Education
 
 - Ph.D. Wireless Communications (candidate), University of Oulu — *expected 2027*  
-- M.Sc. Modern Software and Computing Solutions — Oulu UAS  
+- M.Sc. Modern Software and Computing Solutions — OAMK
 - M.Sc. ICT (Telecommunications) — Asian Institute of Technology  
 - B.Sc. Electrical Engineering (Telecommunications) — University of Peradeniya  
 
@@ -56,4 +56,4 @@ More projects: [**github.com/Inoshas**](https://github.com/Inoshas)
 
 ---
 
-<sub>Oulu, Finland · English (fluent) · Finnish (working)</sub>
+<sub>Finland · English (fluent) · Finnish (working)</sub>
