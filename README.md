@@ -1,9 +1,8 @@
 ## Inosha Sugathapala
 
-**PhD candidate** · Wireless communications · **University of Oulu** (Centre for Wireless Communications)  
-**Software Developer Trainee** · **Nokia** · Oulu, Finland  
+**M.Sc. software & data** · **Wireless communications research** · **Nokia** (Software Developer Trainee) · Oulu, Finland  
 
-I work across **algorithm research**, **data / time-series analytics**, and **product-oriented software**—depending on the role, I lean on publications and simulation, Python ML pipelines, or C++/Linux delivery with Git and CI.
+I build and evaluate **algorithms and models** in MATLAB and Python (simulation, time-series ML, data analytics) and ship **tested software** on C++/Linux with Git, Gerrit, and Jenkins.
 
 ---
 
