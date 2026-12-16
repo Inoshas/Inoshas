@@ -10,7 +10,7 @@ I build and evaluate **algorithms and models** in MATLAB and Python (simulation,
 
 | Area | What I do |
 |------|-----------|
-| **Wireless algorithms & research** | Resource allocation, optimization, simulation; **2× IEEE journal** + **3× IEEE conference** papers ([ORCID](https://orcid.org/0009-0004-7526-6601)) |
+| **Wireless algorithms & research** | Resource allocation, optimization, simulation; **2× IEEE journal** + **4× IEEE conference** papers ([ORCID](https://orcid.org/0009-0004-7526-6601)) |
 | **Data & time-series ML** | Preprocessing, forecasting, benchmarking; **PyTorch** (TCN), leakage-aware features, real grid/weather data |
 | **Data analytics & apps** | **Python**, Streamlit, visualization, regression and exploratory analysis |
 | **Software engineering** | **C++ / Linux** at Nokia; unit & system-level testing; **Git**, **Gerrit**, **Jenkins**, agile/Scrum |
